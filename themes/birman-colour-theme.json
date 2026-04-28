@@ -1,0 +1,124 @@
+{
+    "$schema": "vscode://schemas/color-theme",
+    "name": "Birman",
+    "type": "dark",
+    "colors": {},
+    "tokenColors": [
+        {
+            "name": "Comments",
+            "scope": [
+                "comment",
+                "punctuation.definition.comment"
+            ],
+            "settings": {
+                "foreground": "#E06C75"
+            }
+        },
+        {
+            "name": "Strings",
+            "scope": [
+                "string",
+                "string.regexp",
+                "constant.other.symbol"
+            ],
+            "settings": {
+                "foreground": "#98C379"
+            }
+        },
+        {
+            "name": "Function declarations",
+            "scope": [
+                "entity.name.function",
+                "meta.function entity.name.function",
+                "support.function"
+            ],
+            "settings": {
+                "foreground": "#ffdd00"
+            }
+        },
+        {
+            "name": "Strings: Escape Sequences",
+            "scope": "constant.character.escape",
+            "settings": {
+                "foreground": "#737C8C"
+            }
+        },
+        {
+            "name": "Numbers, Characters",
+            "scope": [
+                "constant.numeric",
+                "constant.character",
+                "constant.keyword",
+                "constant"
+            ],
+            "settings": {
+                "foreground": "#BF79C3"
+            }
+        },
+        {
+            "name": "Global definitions",
+            "scope": "entity.name",
+            "settings": {
+                "foreground": "#61AFEF"
+            }
+        },
+        {
+            "name": "Punctuation",
+            "scope": [
+                "punctuation.section.braces",
+                "punctuation.section.brackets",
+                "punctuation.section.parens",
+                "punctuation.definition.block",
+                "punctuation.definition.parameters",
+                "punctuation.definition.array",
+                "punctuation.definition.dictionary",
+                "meta.brace.round",
+                "meta.brace.square",
+                "meta.brace.curly"
+            ],
+            "settings": {
+                "foreground": "#737C8C"
+            }
+        },
+        {
+            "name": "Invalid",
+            "scope": "invalid",
+            "settings": {
+                "foreground": "#DF334A"
+            }
+        },
+        {
+            "name": "Extra: Diff Range",
+            "scope": [
+                "meta.diff.range",
+                "meta.diff.index",
+                "meta.separator"
+            ],
+            "settings": {
+                "foreground": "#D2D6DB"
+            }
+        },
+        {
+            "name": "Punctuation — braces, brackets, parens",
+            "scope": [],
+            "settings": {
+                "foreground": "#888888"
+            }
+        },
+        {
+            "name": "Extra: Diff From",
+            "scope": "meta.diff.header.from-file",
+            "settings": {
+                "foreground": "#D2D6DB"
+            }
+        },
+        {
+            "name": "Extra: Diff To",
+            "scope": "meta.diff.header.to-file",
+            "settings": {
+                "foreground": "#D2D6DB"
+            }
+        }
+    ],
+    "semanticHighlighting": true
+}

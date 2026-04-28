@@ -1,0 +1,20 @@
+{
+    "name": "birman-colour-theme",
+    "displayName": "Birman Colour Theme",
+    "description": "Birman colour theme for VS Code",
+    "version": "0.0.1",
+    "publisher": "mattbirman",
+    "engines": {
+        "vscode": "^1.74.0"
+    },
+    "categories": ["Themes"],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Birman Colour Theme",
+                "uiTheme": "vs-dark",
+                "path": "./themes/birman-colour-theme.json"
+            }
+        ]
+    }
+}
